@@ -1,0 +1,11 @@
+﻿image,expected_class,predicted_classes,expected_class_detected,detection_count,roboflow_count,yolo_count,fused_count,agreement_count,disagreement_count,review_count,average_confidence,main_class,confidence_level,low_confidence_count,roboflow_error,yolo_error,processing_seconds,annotated_image
+image_2620.jpg,,Nhựa; Nhựa; Kim loại; Nhựa,,4,2,4,4,0,2,2,0.4239,Nhựa,Thấp,4,,,5.0393,annotated_image_2620.jpg
+image_0457.jpg,,Kim loại; Kim loại,,2,2,1,2,0,1,1,0.7432,Kim loại,Cao,1,,,1.8434,annotated_image_0457.jpg
+image_0103.jpg,,Kim loại; Nhựa,,2,2,1,2,1,0,0,0.9601,Nhựa,Cao,0,,,1.9083,annotated_image_0103.jpg
+image_3038.jpg,,Nhựa; Thủy tinh; Khác; Giấy; Khác; Giấy; Nhựa,,7,2,6,7,1,0,0,0.25,Nhựa,Thấp,6,,,2.1987,annotated_image_3038.jpg
+image_1127.jpg,,Giấy,,1,1,1,1,1,0,0,0.8907,Giấy,Cao,0,,,1.4301,annotated_image_1127.jpg
+image_1004.jpg,,Giấy,,1,1,1,1,1,0,0,0.9953,Giấy,Cao,0,,,2.4219,annotated_image_1004.jpg
+image_0915.jpg,,Giấy,,1,1,1,1,1,0,0,0.9829,Giấy,Cao,0,,,2.5638,annotated_image_0915.jpg
+image_0572.jpg,,Thủy tinh; Nhựa; Kim loại; Kim loại,,4,1,4,4,0,1,1,0.4497,Kim loại,Thấp,4,,,1.8330,annotated_image_0572.jpg
+image_3017.jpg,,Nhựa; Nhựa; Giấy; Khác,,4,1,3,4,0,0,0,0.2718,Nhựa,Thấp,3,,,2.5806,annotated_image_3017.jpg
+image_0420.jpg,,Giấy; Kim loại,,2,1,2,2,0,1,1,0.4376,Giấy,Thấp,2,,,1.5823,annotated_image_0420.jpg
